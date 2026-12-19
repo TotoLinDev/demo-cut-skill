@@ -13,7 +13,7 @@ How do you show that two friends can split a bill? Keep both phones visible. Let
 Clone the repository into your personal Codex skills directory. Open a new session and try a prompt below. Planning works without video tools. For beat analysis, see [the command guide](commands.md).
 
 ```sh
-git clone https://github.com/a215445-coder/demo-cut-skill.git ~/.agents/skills/demo-cut-skill
+git clone https://github.com/TotoLinDev/demo-cut-skill.git ~/.agents/skills/demo-cut-skill
 ```
 
 > $demo-cut-skill Plan a 60-second demo from my two mobile recordings. Write English narration and a shot list. Flag any step the recordings cannot prove.
