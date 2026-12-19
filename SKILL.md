@@ -1,9 +1,9 @@
 ---
-name: toto-demo-film
-description: Plan, edit or document a software product demo, mobile app promo or hackathon video using Toto’s SplitLah workflow. Use for 软件宣传片、双机演示、音乐卡点、分镜、英文旁白、局部改版 and saving a finished edit as reusable prompts and commands.
+name: democut
+description: Plan, edit or document a software product demo, mobile app promo or hackathon video using the SplitLah workflow. Use for 软件宣传片、双机演示、音乐卡点、分镜、英文旁白、局部改版 and saving a finished edit as reusable prompts and commands.
 ---
 
-# Toto Demo Film
+# DemoCut
 
 Match the user's language and requested deliverable. For a plan, stop at the requested planning material. For an edit, produce and verify the media when inputs and tools allow. For an archive, go directly to the notebook step.
 
